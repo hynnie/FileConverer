@@ -1,0 +1,15 @@
+# PDF/Word 文件转换工具依赖
+# 安装命令: pip install -r requirements.txt
+
+# GUI框架
+PyQt6>=6.4.0
+
+# PDF处理
+PyMuPDF>=1.22.0
+reportlab>=4.0.0
+
+# Word处理
+python-docx>=1.1.0
+
+# Markdown支持（可选）
+markdown>=3.5.0
